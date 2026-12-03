@@ -1,0 +1,74 @@
+it   0  uf    1.0M  dec    1324  rew +0.561  resets/ep   27.6  ent 2.772  clip 0.00      2s
+it   1  uf    2.0M  dec    2559  rew +0.604  resets/ep   25.7  ent 2.769  clip 0.00      5s
+it   2  uf    3.0M  dec    4003  rew +0.490  resets/ep   30.1  ent 2.764  clip 0.00      7s
+it   3  uf    4.0M  dec    5093  rew +0.712  resets/ep   22.7  ent 2.756  clip 0.00      9s
+it   4  uf    4.9M  dec    6374  rew +0.528  resets/ep   26.7  ent 2.748  clip 0.00     11s
+  [val] score 1.132  e2n3 43.6  e3n4 34.0
+it   5  uf    5.9M  dec    7589  rew +0.580  resets/ep   25.3  ent 2.739  clip 0.00     15s
+it   6  uf    6.9M  dec    8870  rew +0.568  resets/ep   26.7  ent 2.730  clip 0.00     18s
+it   7  uf    7.9M  dec   10114  rew +0.611  resets/ep   25.9  ent 2.724  clip 0.00     20s
+it   8  uf    8.9M  dec   11402  rew +0.529  resets/ep   26.8  ent 2.735  clip 0.00     22s
+it   9  uf    9.9M  dec   12565  rew +0.676  resets/ep   24.2  ent 2.740  clip 0.00     25s
+  [val] score 1.086  e2n3 45.2  e3n4 30.0
+it  10  uf   10.9M  dec   13812  rew +0.597  resets/ep   26.0  ent 2.734  clip 0.00     28s
+it  11  uf   11.9M  dec   15223  rew +0.525  resets/ep   29.4  ent 2.728  clip 0.00     31s
+it  12  uf   12.9M  dec   16559  rew +0.558  resets/ep   27.8  ent 2.726  clip 0.00     33s
+it  13  uf   14.0M  dec   17900  rew +0.594  resets/ep   27.9  ent 2.717  clip 0.00     35s
+it  14  uf   15.0M  dec   19293  rew +0.517  resets/ep   29.0  ent 2.713  clip 0.00     38s
+  [val] score 1.101  e2n3 43.0  e3n4 32.6
+it  15  uf   16.0M  dec   20475  rew +0.655  resets/ep   24.6  ent 2.708  clip 0.00     41s
+  [ckpt] 1.5e7 user-frames crossed at iter 15
+it  16  uf   16.9M  dec   21748  rew +0.577  resets/ep   26.5  ent 2.726  clip 0.00     43s
+it  17  uf   18.0M  dec   23220  rew +0.507  resets/ep   30.7  ent 2.729  clip 0.00     46s
+it  18  uf   18.9M  dec   24434  rew +0.548  resets/ep   25.3  ent 2.735  clip 0.00     48s
+it  19  uf   19.9M  dec   25759  rew +0.623  resets/ep   27.6  ent 2.731  clip 0.00     50s
+  [val] score 1.046  e2n3 43.4  e3n4 29.0
+it  20  uf   20.9M  dec   26924  rew +0.657  resets/ep   24.3  ent 2.729  clip 0.00     54s
+it  21  uf   21.9M  dec   28132  rew +0.637  resets/ep   25.2  ent 2.730  clip 0.00     56s
+it  22  uf   23.0M  dec   29417  rew +0.608  resets/ep   26.8  ent 2.729  clip 0.00     59s
+it  23  uf   23.9M  dec   30693  rew +0.540  resets/ep   26.6  ent 2.725  clip 0.00     62s
+it  24  uf   24.9M  dec   31929  rew +0.586  resets/ep   25.8  ent 2.706  clip 0.01     64s
+  [val] score 1.118  e2n3 43.2  e3n4 33.5
+it  25  uf   25.9M  dec   33319  rew +0.509  resets/ep   29.0  ent 2.689  clip 0.01     67s
+it  26  uf   26.9M  dec   34701  rew +0.565  resets/ep   28.8  ent 2.662  clip 0.00     69s
+it  27  uf   27.9M  dec   35968  rew +0.602  resets/ep   26.4  ent 2.636  clip 0.00     71s
+it  28  uf   28.9M  dec   37213  rew +0.538  resets/ep   25.9  ent 2.613  clip 0.01     74s
+it  29  uf   29.9M  dec   38475  rew +0.590  resets/ep   26.3  ent 2.570  clip 0.00     76s
+  [val] score 1.089  e2n3 42.9  e3n4 32.0
+it  30  uf   30.9M  dec   39858  rew +0.529  resets/ep   28.8  ent 2.542  clip 0.00     80s
+it  31  uf   31.9M  dec   41133  rew +0.577  resets/ep   26.6  ent 2.541  clip 0.00     82s
+it  32  uf   32.8M  dec   42437  rew +0.551  resets/ep   27.2  ent 2.521  clip 0.03     84s
+it  33  uf   33.8M  dec   43791  rew +0.532  resets/ep   28.2  ent 2.431  clip 0.01     86s
+it  34  uf   34.8M  dec   45003  rew +0.585  resets/ep   25.2  ent 2.426  clip 0.01     89s
+  [val] score 1.026  e2n3 42.3  e3n4 28.7
+it  35  uf   35.7M  dec   46240  rew +0.575  resets/ep   25.8  ent 2.466  clip 0.00     92s
+it  36  uf   36.7M  dec   47444  rew +0.642  resets/ep   25.1  ent 2.462  clip 0.01     95s
+it  37  uf   37.7M  dec   48730  rew +0.584  resets/ep   26.8  ent 2.548  clip 0.00     97s
+it  38  uf   38.7M  dec   50025  rew +0.550  resets/ep   27.0  ent 2.555  clip 0.00     99s
+it  39  uf   39.8M  dec   51271  rew +0.685  resets/ep   26.0  ent 2.519  clip 0.00    102s
+  [val] score 1.083  e2n3 44.1  e3n4 30.7
+it  40  uf   40.7M  dec   52420  rew +0.629  resets/ep   23.9  ent 2.560  clip 0.01    105s
+it  41  uf   41.7M  dec   53663  rew +0.616  resets/ep   25.9  ent 2.510  clip 0.00    107s
+it  42  uf   42.7M  dec   55036  rew +0.532  resets/ep   28.6  ent 2.443  clip 0.03    109s
+it  43  uf   43.8M  dec   56266  rew +0.649  resets/ep   25.6  ent 2.407  clip 0.00    112s
+it  44  uf   44.8M  dec   57494  rew +0.642  resets/ep   25.6  ent 2.428  clip 0.01    114s
+  [val] score 1.128  e2n3 45.0  e3n4 32.7
+it  45  uf   45.7M  dec   58620  rew +0.622  resets/ep   23.5  ent 2.528  clip 0.01    118s
+it  46  uf   46.6M  dec   59770  rew +0.599  resets/ep   24.0  ent 2.515  clip 0.00    120s
+it  47  uf   47.6M  dec   61093  rew +0.555  resets/ep   27.6  ent 2.520  clip 0.00    122s
+it  48  uf   48.6M  dec   62488  rew +0.540  resets/ep   29.1  ent 2.506  clip 0.00    125s
+it  49  uf   49.6M  dec   63722  rew +0.569  resets/ep   25.7  ent 2.528  clip 0.00    127s
+  [val] score 1.078  e2n3 42.3  e3n4 31.8
+it  50  uf   50.6M  dec   65008  rew +0.624  resets/ep   26.8  ent 2.486  clip 0.00    131s
+it  51  uf   51.6M  dec   66439  rew +0.511  resets/ep   29.8  ent 2.502  clip 0.01    134s
+it  52  uf   52.6M  dec   67716  rew +0.586  resets/ep   26.6  ent 2.527  clip 0.01    136s
+it  53  uf   53.7M  dec   69094  rew +0.571  resets/ep   28.7  ent 2.535  clip 0.00    138s
+it  54  uf   54.7M  dec   70536  rew +0.562  resets/ep   30.0  ent 2.528  clip 0.00    141s
+  [val] score 1.051  e2n3 44.3  e3n4 28.6
+it  55  uf   55.7M  dec   71779  rew +0.639  resets/ep   25.9  ent 2.505  clip 0.01    145s
+it  56  uf   56.7M  dec   73081  rew +0.508  resets/ep   27.1  ent 2.465  clip 0.00    147s
+it  57  uf   57.7M  dec   74417  rew +0.596  resets/ep   27.8  ent 2.461  clip 0.00    149s
+it  58  uf   58.7M  dec   75628  rew +0.601  resets/ep   25.2  ent 2.502  clip 0.00    152s
+it  59  uf   59.7M  dec   76734  rew +0.642  resets/ep   23.0  ent 2.535  clip 0.00    154s
+  [val] score 1.067  e2n3 41.3  e3n4 31.9
+done: 59.7M user-frames, 76734 decisions, best val 1.026, 155s

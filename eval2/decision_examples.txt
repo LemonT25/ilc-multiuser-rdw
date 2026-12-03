@@ -1,0 +1,486 @@
+
+===== e2 n3 seed 0-3: 75 decision records, 7 applied, 68 evaluated-but-maintained =====
+--- applied ---
+{
+ "frame": 2275,
+ "t": 45.5,
+ "maintain": {
+  "resets": 3,
+  "tti": 1.953,
+  "dmin": 0.506,
+  "J": 3.488
+ },
+ "debt": [
+  0.58,
+  0.62,
+  0.47
+ ],
+ "cands": [
+  {
+   "resets": 5,
+   "tti": 1.247,
+   "dmin": 0.509,
+   "J": 5.312,
+   "user": 1,
+   "type": "reset_now",
+   "dir_deg": 2,
+   "at": 2276,
+   "J_eff": 5.126
+  },
+  {
+   "resets": 3,
+   "tti": 1.107,
+   "dmin": 0.506,
+   "J": 3.277,
+   "user": 1,
+   "type": "reset_at",
+   "dir_deg": -2,
+   "at": 2298,
+   "J_eff": 3.091
+  },
+  {
+   "resets": 3,
+   "tti": 1.953,
+   "dmin": 0.506,
+   "J": 3.488,
+   "user": 1,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 3.488
+  },
+  {
+   "resets": 2,
+   "tti": 0.847,
+   "dmin": 0.609,
+   "J": 2.212,
+   "user": 0,
+   "type": "reset_now",
+   "dir_deg": -113,
+   "at": 2276,
+   "J_eff": 2.038
+  },
+  {
+   "resets": 2,
+   "tti": 0.847,
+   "dmin": 2.018,
+   "J": 2.212,
+   "user": 0,
+   "type": "reset_now",
+   "dir_deg": 106,
+   "at": 2276,
+   "J_eff": 2.038
+  },
+  {
+   "resets": 3,
+   "tti": 1.887,
+   "dmin": 0.506,
+   "J": 3.472,
+   "user": 0,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 3.472
+  },
+  {
+   "resets": 4,
+   "tti": 2.113,
+   "dmin": 0.501,
+   "J": 4.528,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": 151,
+   "at": 2276,
+   "J_eff": 4.388
+  },
+  {
+   "resets": 2,
+   "tti": 0.847,
+   "dmin": 1.671,
+   "J": 2.212,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": -74,
+   "at": 2276,
+   "J_eff": 2.071
+  },
+  {
+   "resets": 1,
+   "tti": 0.847,
+   "dmin": 0.513,
+   "J": 1.212,
+   "user": 2,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 1.212
+  },
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 0.524,
+   "J": 1.0,
+   "user": 1,
+   "type": "reset_now",
+   "dir_deg": 2,
+   "at": 2276,
+   "J_eff": 0.814
+  },
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 0.513,
+   "J": 1.0,
+   "user": 1,
+   "type": "reset_at",
+   "dir_deg": -2,
+   "at": 2298,
+   "J_eff": 0.814
+  },
+  {
+   "resets": 1,
+   "tti": 0.847,
+   "dmin": 0.513,
+   "J": 1.212,
+   "user": 1,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 1.212
+  }
+ ],
+ "chosen": [
+  {
+   "resets": 1,
+   "tti": 0.847,
+   "dmin": 0.513,
+   "J": 1.212,
+   "user": 2,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 1.212
+  }
+ ],
+ "skipped_cands": 0,
+ "applied": [
+  "slow"
+ ]
+}
+--- rejected (margin not met) ---
+{
+ "frame": 2800,
+ "t": 56.0,
+ "maintain": {
+  "resets": 1,
+  "tti": 0.773,
+  "dmin": 0.713,
+  "J": 1.193
+ },
+ "debt": [
+  0.77,
+  2.17,
+  0.69
+ ],
+ "cands": [
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 1.096,
+   "J": 1.0,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": -168,
+   "at": 2801,
+   "J_eff": 0.906
+  },
+  {
+   "resets": 2,
+   "tti": 0.84,
+   "dmin": 0.763,
+   "J": 2.21,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": 69,
+   "at": 2801,
+   "J_eff": 2.116
+  },
+  {
+   "resets": 1,
+   "tti": 0.773,
+   "dmin": 0.713,
+   "J": 1.193,
+   "user": 2,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 1.193
+  }
+ ],
+ "chosen": [],
+ "skipped_cands": 0,
+ "applied": []
+}
+
+===== e3 n6 seed 1-7: 98 decision records, 8 applied, 90 evaluated-but-maintained =====
+--- applied ---
+{
+ "frame": 3650,
+ "t": 73.0,
+ "maintain": {
+  "resets": 2,
+  "tti": 0.953,
+  "dmin": 1.107,
+  "J": 2.238
+ },
+ "debt": [
+  3.83,
+  2.22,
+  4.71,
+  1.06,
+  2.57,
+  2.77
+ ],
+ "cands": [
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 1.108,
+   "J": 1.0,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": -90,
+   "at": 3651,
+   "J_eff": 0.863
+  },
+  {
+   "resets": 2,
+   "tti": 0.087,
+   "dmin": 1.107,
+   "J": 2.022,
+   "user": 2,
+   "type": "reset_at",
+   "dir_deg": -90,
+   "at": 3657,
+   "J_eff": 1.884
+  },
+  {
+   "resets": 2,
+   "tti": 0.953,
+   "dmin": 1.107,
+   "J": 2.238,
+   "user": 2,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 2.238
+  }
+ ],
+ "chosen": [
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 1.108,
+   "J": 1.0,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": -90,
+   "at": 3651,
+   "J_eff": 0.863
+  }
+ ],
+ "skipped_cands": 0,
+ "applied": [
+  "reset_now"
+ ]
+}
+--- rejected (margin not met) ---
+{
+ "frame": 4050,
+ "t": 81.0,
+ "maintain": {
+  "resets": 1,
+  "tti": 0.613,
+  "dmin": 1.24,
+  "J": 1.153
+ },
+ "debt": [
+  4.02,
+  2.74,
+  4.71,
+  1.1,
+  2.85,
+  3.01
+ ],
+ "cands": [
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 1.201,
+   "J": 1.0,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": -90,
+   "at": 4051,
+   "J_eff": 0.872
+  },
+  {
+   "resets": 2,
+   "tti": 0.753,
+   "dmin": 1.241,
+   "J": 2.188,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": 91,
+   "at": 4051,
+   "J_eff": 2.06
+  },
+  {
+   "resets": 1,
+   "tti": 0.613,
+   "dmin": 1.24,
+   "J": 1.153,
+   "user": 2,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 1.153
+  }
+ ],
+ "chosen": [],
+ "skipped_cands": 0,
+ "applied": []
+}
+
+===== e5 n2 seed 0-11: 97 decision records, 3 applied, 94 evaluated-but-maintained =====
+--- applied ---
+{
+ "frame": 700,
+ "t": 14.0,
+ "maintain": {
+  "resets": 3,
+  "tti": 1.08,
+  "dmin": 2.431,
+  "J": 3.27
+ },
+ "debt": [
+  0.0,
+  0.26
+ ],
+ "cands": [
+  {
+   "resets": 2,
+   "tti": 0.467,
+   "dmin": 1.297,
+   "J": 2.117,
+   "user": 0,
+   "type": "reset_now",
+   "dir_deg": 32,
+   "at": 701,
+   "J_eff": 2.117
+  },
+  {
+   "resets": 2,
+   "tti": 0.467,
+   "dmin": 1.527,
+   "J": 2.117,
+   "user": 0,
+   "type": "reset_now",
+   "dir_deg": 11,
+   "at": 701,
+   "J_eff": 2.117
+  },
+  {
+   "resets": 3,
+   "tti": 1.287,
+   "dmin": 2.417,
+   "J": 3.322,
+   "user": 0,
+   "type": "reset_now",
+   "dir_deg": -172,
+   "at": 701,
+   "J_eff": 3.322
+  },
+  {
+   "resets": 3,
+   "tti": 1.08,
+   "dmin": 2.431,
+   "J": 3.27,
+   "user": 0,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 3.27
+  }
+ ],
+ "chosen": [
+  {
+   "resets": 2,
+   "tti": 0.467,
+   "dmin": 1.297,
+   "J": 2.117,
+   "user": 0,
+   "type": "reset_now",
+   "dir_deg": 32,
+   "at": 701,
+   "J_eff": 2.117
+  }
+ ],
+ "skipped_cands": 0,
+ "applied": [
+  "reset_now"
+ ]
+}
+--- rejected (margin not met) ---
+{
+ "frame": 3950,
+ "t": 79.0,
+ "maintain": {
+  "resets": 1,
+  "tti": 0.673,
+  "dmin": 3.044,
+  "J": 1.168
+ },
+ "debt": [
+  0.97,
+  0.5
+ ],
+ "cands": [
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 1.067,
+   "J": 1.0,
+   "user": 0,
+   "type": "reset_now",
+   "dir_deg": -149,
+   "at": 3951,
+   "J_eff": 0.671
+  },
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 3.479,
+   "J": 1.0,
+   "user": 0,
+   "type": "reset_now",
+   "dir_deg": 61,
+   "at": 3951,
+   "J_eff": 0.671
+  },
+  {
+   "resets": 1,
+   "tti": 0.673,
+   "dmin": 3.044,
+   "J": 1.168,
+   "user": 0,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 1.168
+  }
+ ],
+ "chosen": [],
+ "skipped_cands": 0,
+ "applied": []
+}

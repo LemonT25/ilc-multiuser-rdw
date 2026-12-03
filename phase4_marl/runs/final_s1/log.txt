@@ -1,0 +1,332 @@
+it   0  uf    1.0M  dec    1412  rew +0.512  resets/ep   29.4  ent 2.772  clip 0.00      3s
+it   1  uf    2.0M  dec    2906  rew +0.483  resets/ep   31.1  ent 2.771  clip 0.00      5s
+it   2  uf    3.0M  dec    3972  rew +0.625  resets/ep   22.2  ent 2.769  clip 0.00      7s
+it   3  uf    3.9M  dec    5206  rew +0.622  resets/ep   25.7  ent 2.764  clip 0.00     10s
+it   4  uf    4.9M  dec    6468  rew +0.533  resets/ep   26.3  ent 2.760  clip 0.00     12s
+it   5  uf    5.9M  dec    7795  rew +0.605  resets/ep   27.6  ent 2.750  clip 0.00     15s
+it   6  uf    6.9M  dec    9115  rew +0.531  resets/ep   27.5  ent 2.739  clip 0.00     17s
+it   7  uf    7.9M  dec   10324  rew +0.621  resets/ep   25.2  ent 2.721  clip 0.00     19s
+it   8  uf    8.9M  dec   11733  rew +0.457  resets/ep   29.4  ent 2.691  clip 0.00     22s
+it   9  uf    9.9M  dec   13017  rew +0.618  resets/ep   26.8  ent 2.660  clip 0.00     24s
+  [val] score 1.023  e2n3 42.2  e3n4 28.6
+it  10  uf   11.0M  dec   14487  rew +0.520  resets/ep   30.6  ent 2.670  clip 0.00     30s
+it  11  uf   12.0M  dec   15637  rew +0.681  resets/ep   24.0  ent 2.679  clip 0.00     33s
+it  12  uf   13.0M  dec   16976  rew +0.592  resets/ep   27.9  ent 2.681  clip 0.00     35s
+it  13  uf   14.0M  dec   18275  rew +0.588  resets/ep   27.1  ent 2.695  clip 0.00     38s
+it  14  uf   15.1M  dec   19604  rew +0.590  resets/ep   27.7  ent 2.697  clip 0.00     41s
+  [ckpt] 1.5e7 user-frames crossed at iter 14
+it  15  uf   16.1M  dec   20916  rew +0.585  resets/ep   27.3  ent 2.690  clip 0.00     44s
+it  16  uf   17.1M  dec   22292  rew +0.553  resets/ep   28.7  ent 2.665  clip 0.00     47s
+it  17  uf   18.2M  dec   23558  rew +0.619  resets/ep   26.4  ent 2.665  clip 0.00     49s
+it  18  uf   19.2M  dec   24904  rew +0.536  resets/ep   28.0  ent 2.650  clip 0.00     52s
+it  19  uf   20.2M  dec   26180  rew +0.610  resets/ep   26.6  ent 2.632  clip 0.00     54s
+  [val] score 1.075  e2n3 44.1  e3n4 30.2
+it  20  uf   21.2M  dec   27310  rew +0.683  resets/ep   23.5  ent 2.621  clip 0.00     59s
+it  21  uf   22.3M  dec   28575  rew +0.618  resets/ep   26.4  ent 2.590  clip 0.00     62s
+it  22  uf   23.2M  dec   29843  rew +0.567  resets/ep   26.4  ent 2.595  clip 0.01     65s
+it  23  uf   24.2M  dec   31173  rew +0.522  resets/ep   27.7  ent 2.638  clip 0.00     67s
+it  24  uf   25.2M  dec   32500  rew +0.527  resets/ep   27.6  ent 2.630  clip 0.01     69s
+it  25  uf   26.3M  dec   33854  rew +0.582  resets/ep   28.2  ent 2.622  clip 0.00     72s
+it  26  uf   27.2M  dec   35172  rew +0.558  resets/ep   27.5  ent 2.631  clip 0.00     74s
+it  27  uf   28.3M  dec   36462  rew +0.594  resets/ep   26.9  ent 2.616  clip 0.00     76s
+it  28  uf   29.3M  dec   37795  rew +0.539  resets/ep   27.8  ent 2.614  clip 0.00     79s
+it  29  uf   30.3M  dec   39125  rew +0.554  resets/ep   27.7  ent 2.623  clip 0.00     81s
+  [val] score 1.097  e2n3 46.0  e3n4 30.1
+it  30  uf   31.3M  dec   40417  rew +0.535  resets/ep   26.9  ent 2.618  clip 0.00     87s
+it  31  uf   32.3M  dec   41715  rew +0.619  resets/ep   27.0  ent 2.589  clip 0.02     89s
+it  32  uf   33.3M  dec   43106  rew +0.560  resets/ep   29.0  ent 2.524  clip 0.02     92s
+it  33  uf   34.4M  dec   44424  rew +0.556  resets/ep   27.5  ent 2.470  clip 0.00     95s
+it  34  uf   35.5M  dec   45746  rew +0.598  resets/ep   27.5  ent 2.505  clip 0.00     97s
+it  35  uf   36.5M  dec   47047  rew +0.625  resets/ep   27.1  ent 2.509  clip 0.01    100s
+it  36  uf   37.5M  dec   48163  rew +0.613  resets/ep   23.2  ent 2.562  clip 0.02    102s
+it  37  uf   38.4M  dec   49252  rew +0.668  resets/ep   22.7  ent 2.577  clip 0.00    105s
+it  38  uf   39.5M  dec   50685  rew +0.545  resets/ep   29.9  ent 2.582  clip 0.00    107s
+it  39  uf   40.5M  dec   52004  rew +0.515  resets/ep   27.5  ent 2.611  clip 0.00    109s
+  [val] score 1.049  e2n3 42.4  e3n4 30.0
+it  40  uf   41.5M  dec   53330  rew +0.553  resets/ep   27.6  ent 2.605  clip 0.00    115s
+it  41  uf   42.5M  dec   54602  rew +0.587  resets/ep   26.5  ent 2.597  clip 0.00    117s
+it  42  uf   43.5M  dec   55905  rew +0.586  resets/ep   27.1  ent 2.584  clip 0.00    120s
+it  43  uf   44.5M  dec   57180  rew +0.614  resets/ep   26.6  ent 2.577  clip 0.00    122s
+it  44  uf   45.5M  dec   58414  rew +0.632  resets/ep   25.7  ent 2.543  clip 0.00    125s
+it  45  uf   46.5M  dec   59680  rew +0.609  resets/ep   26.4  ent 2.551  clip 0.01    128s
+it  46  uf   47.6M  dec   61131  rew +0.553  resets/ep   30.2  ent 2.554  clip 0.01    130s
+it  47  uf   48.5M  dec   62359  rew +0.572  resets/ep   25.6  ent 2.560  clip 0.00    132s
+it  48  uf   49.5M  dec   63552  rew +0.629  resets/ep   24.9  ent 2.526  clip 0.00    135s
+it  49  uf   50.5M  dec   64965  rew +0.493  resets/ep   29.4  ent 2.509  clip 0.01    137s
+  [val] score 1.037  e2n3 42.8  e3n4 29.0
+it  50  uf   51.5M  dec   66331  rew +0.533  resets/ep   28.5  ent 2.485  clip 0.02    143s
+it  51  uf   52.5M  dec   67644  rew +0.610  resets/ep   27.4  ent 2.487  clip 0.00    145s
+it  52  uf   53.5M  dec   68892  rew +0.566  resets/ep   26.0  ent 2.492  clip 0.00    148s
+it  53  uf   54.5M  dec   70169  rew +0.569  resets/ep   26.6  ent 2.491  clip 0.00    150s
+it  54  uf   55.4M  dec   71462  rew +0.563  resets/ep   26.9  ent 2.484  clip 0.00    153s
+it  55  uf   56.5M  dec   72853  rew +0.568  resets/ep   29.0  ent 2.464  clip 0.01    156s
+it  56  uf   57.5M  dec   74126  rew +0.595  resets/ep   26.5  ent 2.470  clip 0.00    158s
+it  57  uf   58.5M  dec   75367  rew +0.615  resets/ep   25.9  ent 2.436  clip 0.00    161s
+it  58  uf   59.5M  dec   76617  rew +0.602  resets/ep   26.0  ent 2.415  clip 0.00    164s
+it  59  uf   60.5M  dec   77847  rew +0.627  resets/ep   25.6  ent 2.406  clip 0.01    166s
+  [val] score 1.024  e2n3 42.7  e3n4 28.2
+it  60  uf   61.5M  dec   79182  rew +0.536  resets/ep   27.8  ent 2.401  clip 0.01    171s
+it  61  uf   62.5M  dec   80391  rew +0.608  resets/ep   25.2  ent 2.376  clip 0.00    174s
+it  62  uf   63.5M  dec   81749  rew +0.545  resets/ep   28.3  ent 2.365  clip 0.00    176s
+it  63  uf   64.5M  dec   82877  rew +0.667  resets/ep   23.5  ent 2.347  clip 0.00    179s
+it  64  uf   65.5M  dec   84198  rew +0.556  resets/ep   27.5  ent 2.343  clip 0.01    181s
+it  65  uf   66.5M  dec   85315  rew +0.692  resets/ep   23.3  ent 2.333  clip 0.01    184s
+it  66  uf   67.4M  dec   86447  rew +0.629  resets/ep   23.6  ent 2.338  clip 0.03    186s
+it  67  uf   68.4M  dec   87714  rew +0.563  resets/ep   26.4  ent 2.296  clip 0.02    188s
+it  68  uf   69.3M  dec   89022  rew +0.549  resets/ep   27.2  ent 2.255  clip 0.05    191s
+it  69  uf   70.3M  dec   90198  rew +0.648  resets/ep   24.5  ent 2.239  clip 0.01    194s
+  [val] score 1.010  e2n3 41.3  e3n4 28.5
+it  70  uf   71.4M  dec   91399  rew +0.627  resets/ep   25.0  ent 2.258  clip 0.02    199s
+it  71  uf   72.4M  dec   92771  rew +0.535  resets/ep   28.6  ent 2.314  clip 0.00    202s
+it  72  uf   73.3M  dec   93999  rew +0.603  resets/ep   25.6  ent 2.289  clip 0.01    204s
+it  73  uf   74.3M  dec   95275  rew +0.607  resets/ep   26.6  ent 2.316  clip 0.00    206s
+it  74  uf   75.4M  dec   96533  rew +0.637  resets/ep   26.2  ent 2.325  clip 0.01    209s
+it  75  uf   76.3M  dec   97871  rew +0.569  resets/ep   27.9  ent 2.321  clip 0.01    212s
+it  76  uf   77.4M  dec   99271  rew +0.539  resets/ep   29.2  ent 2.327  clip 0.01    214s
+it  77  uf   78.4M  dec  100461  rew +0.637  resets/ep   24.8  ent 2.348  clip 0.00    217s
+it  78  uf   79.4M  dec  101892  rew +0.528  resets/ep   29.8  ent 2.256  clip 0.02    219s
+it  79  uf   80.4M  dec  103194  rew +0.587  resets/ep   27.1  ent 2.268  clip 0.00    222s
+  [val] score 1.057  e2n3 42.8  e3n4 30.1
+it  80  uf   81.4M  dec  104448  rew +0.613  resets/ep   26.1  ent 2.259  clip 0.01    227s
+it  81  uf   82.3M  dec  105552  rew +0.686  resets/ep   23.0  ent 2.187  clip 0.01    230s
+it  82  uf   83.3M  dec  106920  rew +0.562  resets/ep   28.5  ent 2.147  clip 0.01    232s
+it  83  uf   84.4M  dec  108271  rew +0.576  resets/ep   28.1  ent 2.137  clip 0.00    235s
+it  84  uf   85.4M  dec  109566  rew +0.628  resets/ep   27.0  ent 2.184  clip 0.03    238s
+it  85  uf   86.4M  dec  110761  rew +0.601  resets/ep   24.9  ent 2.222  clip 0.00    241s
+it  86  uf   87.4M  dec  111936  rew +0.616  resets/ep   24.5  ent 2.207  clip 0.00    243s
+it  87  uf   88.4M  dec  113203  rew +0.576  resets/ep   26.4  ent 2.186  clip 0.02    246s
+it  88  uf   89.3M  dec  114363  rew +0.597  resets/ep   24.2  ent 2.162  clip 0.00    248s
+it  89  uf   90.3M  dec  115665  rew +0.551  resets/ep   27.1  ent 2.123  clip 0.00    251s
+  [val] score 1.072  e2n3 44.1  e3n4 30.0
+it  90  uf   91.3M  dec  116988  rew +0.553  resets/ep   27.6  ent 2.107  clip 0.00    256s
+it  91  uf   92.3M  dec  118368  rew +0.563  resets/ep   28.8  ent 2.075  clip 0.01    259s
+it  92  uf   93.3M  dec  119587  rew +0.629  resets/ep   25.4  ent 2.092  clip 0.00    261s
+it  93  uf   94.3M  dec  120811  rew +0.560  resets/ep   25.5  ent 2.077  clip 0.01    264s
+it  94  uf   95.3M  dec  122191  rew +0.550  resets/ep   28.8  ent 2.064  clip 0.00    266s
+it  95  uf   96.2M  dec  123407  rew +0.571  resets/ep   25.3  ent 2.081  clip 0.00    269s
+it  96  uf   97.2M  dec  124782  rew +0.504  resets/ep   28.6  ent 1.997  clip 0.00    271s
+it  97  uf   98.2M  dec  125987  rew +0.566  resets/ep   25.1  ent 2.033  clip 0.03    273s
+it  98  uf   99.2M  dec  127306  rew +0.561  resets/ep   27.5  ent 2.018  clip 0.02    276s
+it  99  uf  100.2M  dec  128638  rew +0.586  resets/ep   27.8  ent 2.043  clip 0.01    279s
+  [val] score 1.047  e2n3 42.1  e3n4 30.1
+it 100  uf  101.2M  dec  129844  rew +0.657  resets/ep   25.1  ent 2.031  clip 0.02    286s
+it 101  uf  102.2M  dec  131214  rew +0.543  resets/ep   28.5  ent 2.042  clip 0.01    288s
+it 102  uf  103.3M  dec  132557  rew +0.551  resets/ep   28.0  ent 2.027  clip 0.00    291s
+it 103  uf  104.3M  dec  133771  rew +0.661  resets/ep   25.3  ent 1.973  clip 0.00    293s
+it 104  uf  105.3M  dec  135034  rew +0.595  resets/ep   26.3  ent 1.925  clip 0.00    296s
+it 105  uf  106.3M  dec  136203  rew +0.607  resets/ep   24.4  ent 1.895  clip 0.03    299s
+it 106  uf  107.3M  dec  137357  rew +0.676  resets/ep   24.0  ent 1.853  clip 0.00    302s
+it 107  uf  108.4M  dec  138562  rew +0.721  resets/ep   25.1  ent 1.806  clip 0.01    305s
+it 108  uf  109.5M  dec  139994  rew +0.570  resets/ep   29.8  ent 1.811  clip 0.00    308s
+it 109  uf  110.5M  dec  141287  rew +0.567  resets/ep   26.9  ent 1.863  clip 0.03    310s
+  [val] score 1.085  e2n3 44.2  e3n4 30.8
+it 110  uf  111.5M  dec  142576  rew +0.615  resets/ep   26.9  ent 1.908  clip 0.00    315s
+it 111  uf  112.6M  dec  144013  rew +0.569  resets/ep   29.9  ent 1.864  clip 0.07    318s
+it 112  uf  113.6M  dec  145327  rew +0.561  resets/ep   27.4  ent 1.864  clip 0.00    320s
+it 113  uf  114.5M  dec  146496  rew +0.644  resets/ep   24.4  ent 1.874  clip 0.00    322s
+it 114  uf  115.6M  dec  147732  rew +0.644  resets/ep   25.8  ent 1.886  clip 0.01    325s
+it 115  uf  116.5M  dec  149028  rew +0.515  resets/ep   27.0  ent 1.936  clip 0.00    327s
+it 116  uf  117.5M  dec  150217  rew +0.620  resets/ep   24.8  ent 1.949  clip 0.00    329s
+it 117  uf  118.5M  dec  151535  rew +0.591  resets/ep   27.5  ent 1.911  clip 0.02    332s
+it 118  uf  119.5M  dec  152895  rew +0.588  resets/ep   28.3  ent 1.914  clip 0.00    334s
+it 119  uf  120.5M  dec  154248  rew +0.494  resets/ep   28.2  ent 1.954  clip 0.07    336s
+  [val] score 1.034  e2n3 40.6  e3n4 30.5
+it 120  uf  121.4M  dec  155369  rew +0.650  resets/ep   23.4  ent 1.958  clip 0.00    341s
+it 121  uf  122.5M  dec  156695  rew +0.595  resets/ep   27.6  ent 1.951  clip 0.00    344s
+it 122  uf  123.5M  dec  157975  rew +0.646  resets/ep   26.7  ent 1.956  clip 0.00    347s
+it 123  uf  124.5M  dec  159221  rew +0.574  resets/ep   26.0  ent 1.980  clip 0.01    349s
+it 124  uf  125.6M  dec  160680  rew +0.566  resets/ep   30.4  ent 1.990  clip 0.03    352s
+it 125  uf  126.7M  dec  162040  rew +0.578  resets/ep   28.3  ent 1.995  clip 0.01    355s
+it 126  uf  127.7M  dec  163395  rew +0.583  resets/ep   28.2  ent 1.963  clip 0.00    357s
+it 127  uf  128.7M  dec  164587  rew +0.595  resets/ep   24.8  ent 1.924  clip 0.00    359s
+it 128  uf  129.6M  dec  165735  rew +0.652  resets/ep   23.9  ent 1.933  clip 0.01    362s
+it 129  uf  130.6M  dec  167000  rew +0.570  resets/ep   26.4  ent 1.901  clip 0.01    364s
+  [val] score 1.041  e2n3 43.7  e3n4 28.5
+it 130  uf  131.6M  dec  168346  rew +0.566  resets/ep   28.0  ent 1.919  clip 0.02    370s
+it 131  uf  132.5M  dec  169617  rew +0.551  resets/ep   26.5  ent 1.972  clip 0.03    372s
+it 132  uf  133.6M  dec  170967  rew +0.587  resets/ep   28.1  ent 1.956  clip 0.01    375s
+it 133  uf  134.6M  dec  172250  rew +0.545  resets/ep   26.7  ent 1.917  clip 0.01    377s
+it 134  uf  135.6M  dec  173459  rew +0.621  resets/ep   25.2  ent 1.902  clip 0.03    379s
+it 135  uf  136.6M  dec  174676  rew +0.637  resets/ep   25.4  ent 1.922  clip 0.02    382s
+it 136  uf  137.5M  dec  175860  rew +0.655  resets/ep   24.7  ent 1.958  clip 0.03    384s
+it 137  uf  138.5M  dec  177167  rew +0.574  resets/ep   27.2  ent 1.905  clip 0.00    387s
+it 138  uf  139.4M  dec  178437  rew +0.529  resets/ep   26.5  ent 1.887  clip 0.03    389s
+it 139  uf  140.5M  dec  179895  rew +0.543  resets/ep   30.4  ent 1.831  clip 0.02    392s
+  [val] score 1.057  e2n3 40.7  e3n4 31.8
+it 140  uf  141.5M  dec  181221  rew +0.576  resets/ep   27.6  ent 1.781  clip 0.02    397s
+it 141  uf  142.5M  dec  182417  rew +0.700  resets/ep   24.9  ent 1.768  clip 0.02    400s
+it 142  uf  143.6M  dec  183650  rew +0.637  resets/ep   25.7  ent 1.699  clip 0.01    402s
+it 143  uf  144.6M  dec  184995  rew +0.530  resets/ep   28.0  ent 1.717  clip 0.01    405s
+it 144  uf  145.7M  dec  186314  rew +0.643  resets/ep   27.5  ent 1.731  clip 0.04    408s
+it 145  uf  146.6M  dec  187497  rew +0.610  resets/ep   24.6  ent 1.820  clip 0.03    410s
+it 146  uf  147.7M  dec  188789  rew +0.635  resets/ep   26.9  ent 1.825  clip 0.01    412s
+it 147  uf  148.6M  dec  189972  rew +0.675  resets/ep   24.6  ent 1.860  clip 0.05    415s
+it 148  uf  149.6M  dec  191118  rew +0.644  resets/ep   23.9  ent 1.861  clip 0.01    417s
+it 149  uf  150.6M  dec  192407  rew +0.561  resets/ep   26.9  ent 1.867  clip 0.02    420s
+  [val] score 1.099  e2n3 42.3  e3n4 33.0
+it 150  uf  151.6M  dec  193721  rew +0.592  resets/ep   27.4  ent 1.877  clip 0.04    425s
+it 151  uf  152.6M  dec  195103  rew +0.560  resets/ep   28.8  ent 1.874  clip 0.04    427s
+it 152  uf  153.6M  dec  196278  rew +0.656  resets/ep   24.5  ent 1.891  clip 0.04    430s
+it 153  uf  154.7M  dec  197543  rew +0.635  resets/ep   26.4  ent 1.843  clip 0.07    432s
+it 154  uf  155.8M  dec  198856  rew +0.680  resets/ep   27.4  ent 1.800  clip 0.03    435s
+it 155  uf  156.8M  dec  200380  rew +0.504  resets/ep   31.8  ent 1.764  clip 0.00    438s
+it 156  uf  157.8M  dec  201635  rew +0.671  resets/ep   26.1  ent 1.807  clip 0.00    440s
+it 157  uf  158.8M  dec  202888  rew +0.648  resets/ep   26.1  ent 1.784  clip 0.00    443s
+it 158  uf  159.8M  dec  204190  rew +0.586  resets/ep   27.1  ent 1.863  clip 0.01    445s
+it 159  uf  160.8M  dec  205588  rew +0.513  resets/ep   29.1  ent 1.910  clip 0.01    447s
+  [val] score 1.090  e2n3 42.5  e3n4 32.4
+it 160  uf  161.8M  dec  206846  rew +0.586  resets/ep   26.2  ent 1.929  clip 0.00    452s
+it 161  uf  162.8M  dec  208083  rew +0.651  resets/ep   25.8  ent 1.891  clip 0.00    455s
+it 162  uf  163.8M  dec  209366  rew +0.598  resets/ep   26.7  ent 1.830  clip 0.00    458s
+it 163  uf  164.8M  dec  210771  rew +0.571  resets/ep   29.3  ent 1.783  clip 0.03    460s
+it 164  uf  165.8M  dec  212065  rew +0.571  resets/ep   27.0  ent 1.779  clip 0.02    462s
+it 165  uf  166.8M  dec  213284  rew +0.601  resets/ep   25.4  ent 1.792  clip 0.01    465s
+it 166  uf  167.8M  dec  214598  rew +0.615  resets/ep   27.4  ent 1.851  clip 0.00    467s
+it 167  uf  168.8M  dec  215949  rew +0.530  resets/ep   28.1  ent 1.872  clip 0.00    469s
+it 168  uf  169.7M  dec  217144  rew +0.621  resets/ep   24.9  ent 1.916  clip 0.00    472s
+it 169  uf  170.8M  dec  218478  rew +0.584  resets/ep   27.8  ent 1.828  clip 0.03    474s
+  [val] score 1.089  e2n3 42.8  e3n4 32.1
+it 170  uf  171.8M  dec  219728  rew +0.636  resets/ep   26.0  ent 1.825  clip 0.03    480s
+it 171  uf  172.7M  dec  220961  rew +0.578  resets/ep   25.7  ent 1.852  clip 0.00    482s
+it 172  uf  173.8M  dec  222395  rew +0.544  resets/ep   29.9  ent 1.790  clip 0.01    485s
+it 173  uf  174.8M  dec  223750  rew +0.524  resets/ep   28.2  ent 1.803  clip 0.03    487s
+it 174  uf  175.9M  dec  225082  rew +0.611  resets/ep   27.8  ent 1.789  clip 0.00    490s
+it 175  uf  176.8M  dec  226352  rew +0.567  resets/ep   26.5  ent 1.837  clip 0.00    492s
+it 176  uf  177.8M  dec  227633  rew +0.521  resets/ep   26.7  ent 1.912  clip 0.00    494s
+it 177  uf  178.8M  dec  228949  rew +0.597  resets/ep   27.4  ent 1.894  clip 0.00    496s
+it 178  uf  179.9M  dec  230351  rew +0.580  resets/ep   29.2  ent 1.901  clip 0.02    499s
+it 179  uf  180.8M  dec  231566  rew +0.618  resets/ep   25.3  ent 1.951  clip 0.02    501s
+  [val] score 1.040  e2n3 42.4  e3n4 29.4
+it 180  uf  181.8M  dec  232899  rew +0.591  resets/ep   27.8  ent 1.888  clip 0.04    506s
+it 181  uf  182.8M  dec  234187  rew +0.602  resets/ep   26.8  ent 1.906  clip 0.00    508s
+it 182  uf  183.9M  dec  235559  rew +0.577  resets/ep   28.6  ent 1.917  clip 0.01    511s
+it 183  uf  184.8M  dec  236677  rew +0.660  resets/ep   23.3  ent 2.014  clip 0.01    513s
+it 184  uf  185.9M  dec  237972  rew +0.623  resets/ep   27.0  ent 2.000  clip 0.00    515s
+it 185  uf  186.9M  dec  239280  rew +0.577  resets/ep   27.2  ent 1.986  clip 0.01    518s
+it 186  uf  187.8M  dec  240614  rew +0.564  resets/ep   27.8  ent 1.978  clip 0.01    520s
+it 187  uf  188.9M  dec  241856  rew +0.629  resets/ep   25.9  ent 1.967  clip 0.00    522s
+it 188  uf  189.9M  dec  242990  rew +0.700  resets/ep   23.6  ent 1.970  clip 0.01    525s
+it 189  uf  190.9M  dec  244292  rew +0.596  resets/ep   27.1  ent 1.933  clip 0.00    527s
+  [val] score 1.044  e2n3 42.8  e3n4 29.3
+it 190  uf  191.9M  dec  245610  rew +0.540  resets/ep   27.5  ent 1.930  clip 0.00    532s
+it 191  uf  192.8M  dec  246719  rew +0.684  resets/ep   23.1  ent 1.936  clip 0.00    535s
+it 192  uf  193.9M  dec  248025  rew +0.615  resets/ep   27.2  ent 1.917  clip 0.01    537s
+it 193  uf  194.8M  dec  249339  rew +0.520  resets/ep   27.4  ent 1.883  clip 0.00    539s
+it 194  uf  195.8M  dec  250694  rew +0.553  resets/ep   28.2  ent 1.840  clip 0.00    542s
+it 195  uf  196.9M  dec  252014  rew +0.584  resets/ep   27.5  ent 1.819  clip 0.01    544s
+it 196  uf  197.8M  dec  253355  rew +0.521  resets/ep   27.9  ent 1.841  clip 0.01    546s
+it 197  uf  198.8M  dec  254642  rew +0.591  resets/ep   26.8  ent 1.828  clip 0.01    549s
+it 198  uf  199.9M  dec  255935  rew +0.606  resets/ep   26.9  ent 1.756  clip 0.05    551s
+it 199  uf  200.8M  dec  257268  rew +0.567  resets/ep   27.8  ent 1.773  clip 0.01    554s
+  [val] score 1.046  e2n3 41.9  e3n4 30.2
+it 200  uf  201.8M  dec  258572  rew +0.554  resets/ep   27.2  ent 1.733  clip 0.00    559s
+it 201  uf  202.9M  dec  259888  rew +0.603  resets/ep   27.4  ent 1.716  clip 0.00    562s
+it 202  uf  203.9M  dec  261086  rew +0.667  resets/ep   25.0  ent 1.757  clip 0.00    564s
+it 203  uf  204.8M  dec  262219  rew +0.675  resets/ep   23.6  ent 1.778  clip 0.03    566s
+it 204  uf  205.8M  dec  263511  rew +0.592  resets/ep   26.9  ent 1.798  clip 0.00    569s
+it 205  uf  206.8M  dec  264783  rew +0.623  resets/ep   26.5  ent 1.772  clip 0.01    571s
+it 206  uf  207.8M  dec  266147  rew +0.613  resets/ep   28.4  ent 1.759  clip 0.02    574s
+it 207  uf  208.8M  dec  267335  rew +0.646  resets/ep   24.8  ent 1.790  clip 0.00    576s
+it 208  uf  209.7M  dec  268517  rew +0.615  resets/ep   24.6  ent 1.797  clip 0.01    578s
+it 209  uf  210.7M  dec  269767  rew +0.569  resets/ep   26.0  ent 1.785  clip 0.00    581s
+  [val] score 1.059  e2n3 42.2  e3n4 30.7
+it 210  uf  211.6M  dec  270909  rew +0.662  resets/ep   23.8  ent 1.769  clip 0.01    585s
+it 211  uf  212.6M  dec  272244  rew +0.601  resets/ep   27.8  ent 1.760  clip 0.02    588s
+it 212  uf  213.6M  dec  273522  rew +0.588  resets/ep   26.6  ent 1.751  clip 0.02    590s
+it 213  uf  214.6M  dec  274788  rew +0.624  resets/ep   26.4  ent 1.784  clip 0.01    593s
+it 214  uf  215.6M  dec  275999  rew +0.661  resets/ep   25.2  ent 1.766  clip 0.01    595s
+it 215  uf  216.6M  dec  277332  rew +0.576  resets/ep   27.8  ent 1.728  clip 0.01    598s
+it 216  uf  217.7M  dec  278578  rew +0.654  resets/ep   26.0  ent 1.711  clip 0.01    600s
+it 217  uf  218.7M  dec  279830  rew +0.630  resets/ep   26.1  ent 1.750  clip 0.01    603s
+it 218  uf  219.6M  dec  281156  rew +0.549  resets/ep   27.6  ent 1.782  clip 0.01    605s
+it 219  uf  220.6M  dec  282384  rew +0.639  resets/ep   25.6  ent 1.836  clip 0.02    608s
+  [val] score 1.019  e2n3 42.1  e3n4 28.4
+it 220  uf  221.7M  dec  283715  rew +0.577  resets/ep   27.7  ent 1.822  clip 0.00    613s
+it 221  uf  222.7M  dec  284926  rew +0.675  resets/ep   25.2  ent 1.813  clip 0.01    615s
+it 222  uf  223.6M  dec  286217  rew +0.593  resets/ep   26.9  ent 1.806  clip 0.00    617s
+it 223  uf  224.7M  dec  287503  rew +0.644  resets/ep   26.8  ent 1.792  clip 0.03    620s
+it 224  uf  225.6M  dec  288762  rew +0.566  resets/ep   26.2  ent 1.735  clip 0.02    622s
+it 225  uf  226.6M  dec  290120  rew +0.535  resets/ep   28.3  ent 1.749  clip 0.02    624s
+it 226  uf  227.6M  dec  291411  rew +0.625  resets/ep   26.9  ent 1.774  clip 0.01    627s
+it 227  uf  228.6M  dec  292797  rew +0.552  resets/ep   28.9  ent 1.712  clip 0.02    629s
+it 228  uf  229.7M  dec  294067  rew +0.627  resets/ep   26.5  ent 1.685  clip 0.01    632s
+it 229  uf  230.7M  dec  295489  rew +0.559  resets/ep   29.6  ent 1.714  clip 0.01    634s
+  [val] score 1.008  e2n3 42.3  e3n4 27.6
+it 230  uf  231.7M  dec  296716  rew +0.636  resets/ep   25.6  ent 1.726  clip 0.01    639s
+it 231  uf  232.7M  dec  297907  rew +0.653  resets/ep   24.8  ent 1.657  clip 0.03    641s
+it 232  uf  233.7M  dec  299222  rew +0.589  resets/ep   27.4  ent 1.708  clip 0.01    644s
+it 233  uf  234.7M  dec  300521  rew +0.623  resets/ep   27.1  ent 1.651  clip 0.02    646s
+it 234  uf  235.7M  dec  301910  rew +0.607  resets/ep   28.9  ent 1.683  clip 0.00    649s
+it 235  uf  236.7M  dec  303191  rew +0.637  resets/ep   26.7  ent 1.657  clip 0.01    651s
+it 236  uf  237.8M  dec  304563  rew +0.559  resets/ep   28.6  ent 1.686  clip 0.02    654s
+it 237  uf  238.8M  dec  305788  rew +0.667  resets/ep   25.5  ent 1.734  clip 0.01    657s
+it 238  uf  239.8M  dec  307055  rew +0.640  resets/ep   26.4  ent 1.752  clip 0.01    659s
+it 239  uf  240.8M  dec  308295  rew +0.636  resets/ep   25.8  ent 1.728  clip 0.02    661s
+  [val] score 1.033  e2n3 42.1  e3n4 29.2
+it 240  uf  241.8M  dec  309542  rew +0.605  resets/ep   26.0  ent 1.809  clip 0.02    666s
+it 241  uf  242.8M  dec  310718  rew +0.675  resets/ep   24.5  ent 1.840  clip 0.01    668s
+it 242  uf  243.7M  dec  311724  rew +0.733  resets/ep   21.0  ent 1.872  clip 0.00    671s
+it 243  uf  244.7M  dec  312885  rew +0.638  resets/ep   24.2  ent 1.867  clip 0.01    673s
+it 244  uf  245.7M  dec  314199  rew +0.602  resets/ep   27.4  ent 1.820  clip 0.01    676s
+it 245  uf  246.7M  dec  315407  rew +0.631  resets/ep   25.2  ent 1.804  clip 0.03    678s
+it 246  uf  247.8M  dec  316652  rew +0.709  resets/ep   25.9  ent 1.780  clip 0.00    681s
+it 247  uf  248.7M  dec  317819  rew +0.614  resets/ep   24.3  ent 1.792  clip 0.00    683s
+it 248  uf  249.7M  dec  318857  rew +0.757  resets/ep   21.6  ent 1.736  clip 0.00    686s
+it 249  uf  250.7M  dec  320081  rew +0.672  resets/ep   25.5  ent 1.740  clip 0.02    688s
+  [val] score 1.038  e2n3 41.3  e3n4 30.2
+it 250  uf  251.7M  dec  321355  rew +0.653  resets/ep   26.5  ent 1.726  clip 0.01    693s
+it 251  uf  252.6M  dec  322557  rew +0.530  resets/ep   25.0  ent 1.646  clip 0.00    695s
+it 252  uf  253.6M  dec  323850  rew +0.654  resets/ep   26.9  ent 1.667  clip 0.01    697s
+it 253  uf  254.7M  dec  325132  rew +0.618  resets/ep   26.7  ent 1.602  clip 0.02    700s
+it 254  uf  255.7M  dec  326459  rew +0.645  resets/ep   27.6  ent 1.634  clip 0.00    702s
+it 255  uf  256.6M  dec  327623  rew +0.642  resets/ep   24.2  ent 1.627  clip 0.01    705s
+it 256  uf  257.7M  dec  328932  rew +0.586  resets/ep   27.3  ent 1.617  clip 0.00    707s
+it 257  uf  258.6M  dec  330038  rew +0.718  resets/ep   23.0  ent 1.675  clip 0.02    710s
+it 258  uf  259.7M  dec  331329  rew +0.680  resets/ep   26.9  ent 1.670  clip 0.02    712s
+it 259  uf  260.7M  dec  332574  rew +0.684  resets/ep   25.9  ent 1.723  clip 0.00    715s
+  [val] score 1.029  e2n3 41.0  e3n4 29.9
+it 260  uf  261.7M  dec  333776  rew +0.618  resets/ep   25.0  ent 1.712  clip 0.02    720s
+it 261  uf  262.6M  dec  335067  rew +0.551  resets/ep   26.9  ent 1.721  clip 0.01    722s
+it 262  uf  263.6M  dec  336485  rew +0.548  resets/ep   29.5  ent 1.727  clip 0.02    724s
+it 263  uf  264.6M  dec  337694  rew +0.675  resets/ep   25.2  ent 1.719  clip 0.03    727s
+it 264  uf  265.6M  dec  338886  rew +0.703  resets/ep   24.8  ent 1.718  clip 0.03    730s
+it 265  uf  266.7M  dec  340130  rew +0.679  resets/ep   25.9  ent 1.672  clip 0.01    732s
+it 266  uf  267.7M  dec  341328  rew +0.641  resets/ep   25.0  ent 1.676  clip 0.02    735s
+it 267  uf  268.7M  dec  342527  rew +0.674  resets/ep   25.0  ent 1.676  clip 0.03    737s
+it 268  uf  269.6M  dec  343801  rew +0.595  resets/ep   26.5  ent 1.645  clip 0.01    739s
+it 269  uf  270.6M  dec  344965  rew +0.666  resets/ep   24.2  ent 1.707  clip 0.02    742s
+  [val] score 1.084  e2n3 43.8  e3n4 31.0
+it 270  uf  271.6M  dec  346275  rew +0.581  resets/ep   27.3  ent 1.713  clip 0.01    747s
+it 271  uf  272.6M  dec  347593  rew +0.617  resets/ep   27.5  ent 1.693  clip 0.03    750s
+it 272  uf  273.6M  dec  348838  rew +0.612  resets/ep   25.9  ent 1.719  clip 0.00    752s
+it 273  uf  274.6M  dec  350096  rew +0.654  resets/ep   26.2  ent 1.765  clip 0.04    755s
+it 274  uf  275.6M  dec  351330  rew +0.619  resets/ep   25.7  ent 1.745  clip 0.01    757s
+it 275  uf  276.6M  dec  352585  rew +0.615  resets/ep   26.1  ent 1.776  clip 0.01    760s
+it 276  uf  277.6M  dec  353869  rew +0.668  resets/ep   26.8  ent 1.717  clip 0.01    762s
+it 277  uf  278.6M  dec  355085  rew +0.667  resets/ep   25.3  ent 1.696  clip 0.02    765s
+it 278  uf  279.7M  dec  356534  rew +0.533  resets/ep   30.2  ent 1.650  clip 0.01    767s
+it 279  uf  280.7M  dec  357938  rew +0.550  resets/ep   29.2  ent 1.620  clip 0.00    769s
+  [val] score 1.017  e2n3 41.0  e3n4 29.1
+it 280  uf  281.7M  dec  359262  rew +0.638  resets/ep   27.6  ent 1.606  clip 0.02    774s
+it 281  uf  282.6M  dec  360464  rew +0.700  resets/ep   25.0  ent 1.660  clip 0.06    777s
+it 282  uf  283.7M  dec  361741  rew +0.620  resets/ep   26.6  ent 1.653  clip 0.00    779s
+it 283  uf  284.7M  dec  363001  rew +0.638  resets/ep   26.2  ent 1.661  clip 0.00    782s
+it 284  uf  285.8M  dec  364283  rew +0.622  resets/ep   26.7  ent 1.592  clip 0.01    785s
+it 285  uf  286.8M  dec  365480  rew +0.692  resets/ep   24.9  ent 1.614  clip 0.01    787s
+it 286  uf  287.8M  dec  366646  rew +0.686  resets/ep   24.3  ent 1.685  clip 0.01    789s
+it 287  uf  288.8M  dec  367786  rew +0.643  resets/ep   23.8  ent 1.691  clip 0.04    791s
+it 288  uf  289.8M  dec  369033  rew +0.632  resets/ep   26.0  ent 1.649  clip 0.01    794s
+it 289  uf  290.8M  dec  370352  rew +0.625  resets/ep   27.5  ent 1.671  clip 0.03    796s
+  [val] score 1.039  e2n3 41.2  e3n4 30.3
+it 290  uf  291.8M  dec  371640  rew +0.605  resets/ep   26.8  ent 1.649  clip 0.00    801s
+it 291  uf  292.8M  dec  372935  rew +0.590  resets/ep   27.0  ent 1.668  clip 0.00    804s
+it 292  uf  293.8M  dec  374167  rew +0.681  resets/ep   25.7  ent 1.664  clip 0.02    806s
+it 293  uf  294.8M  dec  375324  rew +0.714  resets/ep   24.1  ent 1.649  clip 0.00    809s
+it 294  uf  295.8M  dec  376571  rew +0.648  resets/ep   26.0  ent 1.644  clip 0.01    811s
+it 295  uf  296.9M  dec  377923  rew +0.586  resets/ep   28.2  ent 1.659  clip 0.01    813s
+it 296  uf  297.9M  dec  379256  rew +0.566  resets/ep   27.8  ent 1.609  clip 0.04    816s
+it 297  uf  298.9M  dec  380353  rew +0.713  resets/ep   22.9  ent 1.613  clip 0.00    818s
+it 298  uf  299.9M  dec  381549  rew +0.681  resets/ep   24.9  ent 1.574  clip 0.01    821s
+it 299  uf  301.0M  dec  382922  rew +0.586  resets/ep   28.6  ent 1.590  clip 0.04    823s
+  [val] score 1.049  e2n3 42.6  e3n4 29.8
+done: 301.0M user-frames, 382922 decisions, best val 1.008, 826s

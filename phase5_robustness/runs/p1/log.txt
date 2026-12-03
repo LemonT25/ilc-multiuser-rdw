@@ -1,0 +1,181 @@
+it   0  uf    1.0M  rew -0.749  resets/ep  658.6  proact/ep 645.6  ent 2.301      5s
+it   1  uf    2.0M  rew -0.648  resets/ep  593.2  proact/ep 576.5  ent 2.194     10s
+it   2  uf    3.0M  rew -0.521  resets/ep  434.2  proact/ep 420.7  ent 2.051     14s
+it   3  uf    3.9M  rew -0.428  resets/ep  390.2  proact/ep 373.3  ent 1.834     19s
+it   4  uf    4.9M  rew -0.269  resets/ep  255.1  proact/ep 235.4  ent 1.707     23s
+  [val] score 1.087  e2n3 40.9  e3n4 33.4
+it   5  uf    5.9M  rew -0.162  resets/ep  182.2  proact/ep 159.6  ent 1.266     29s
+it   6  uf    6.9M  rew -0.072  resets/ep  100.1  proact/ep  76.5  ent 1.106     34s
+it   7  uf    8.0M  rew -0.035  resets/ep   71.0  proact/ep  46.8  ent 0.958     38s
+it   8  uf    8.9M  rew -0.015  resets/ep   50.7  proact/ep  24.9  ent 0.850     43s
+it   9  uf    9.9M  rew +0.007  resets/ep   36.9  proact/ep  10.8  ent 0.753     48s
+  [val] score 1.069  e2n3 42.2  e3n4 31.3
+it  10  uf   11.0M  rew +0.009  resets/ep   35.1  proact/ep   6.3  ent 0.709     54s
+it  11  uf   12.0M  rew +0.017  resets/ep   28.1  proact/ep   2.3  ent 0.691     59s
+it  12  uf   13.0M  rew +0.017  resets/ep   27.6  proact/ep   1.3  ent 0.686     64s
+it  13  uf   14.1M  rew +0.015  resets/ep   29.4  proact/ep   1.2  ent 0.693     68s
+it  14  uf   15.1M  rew +0.020  resets/ep   26.6  proact/ep   0.6  ent 0.639     74s
+  [val] score 1.069  e2n3 42.2  e3n4 31.3
+it  15  uf   16.1M  rew +0.019  resets/ep   25.5  proact/ep   0.4  ent 0.669     80s
+it  16  uf   17.2M  rew +0.013  resets/ep   31.0  proact/ep   0.6  ent 0.697     85s
+it  17  uf   18.2M  rew +0.015  resets/ep   29.7  proact/ep   0.2  ent 0.694     90s
+it  18  uf   19.2M  rew +0.020  resets/ep   25.9  proact/ep   0.2  ent 0.613     95s
+it  19  uf   20.3M  rew +0.019  resets/ep   26.8  proact/ep   0.2  ent 0.580     99s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  20  uf   21.2M  rew +0.023  resets/ep   22.6  proact/ep   0.2  ent 0.516    106s
+it  21  uf   22.3M  rew +0.020  resets/ep   26.0  proact/ep   0.1  ent 0.489    111s
+it  22  uf   23.2M  rew +0.016  resets/ep   27.7  proact/ep   0.1  ent 0.534    116s
+it  23  uf   24.2M  rew +0.015  resets/ep   29.0  proact/ep   0.2  ent 0.564    120s
+it  24  uf   25.2M  rew +0.016  resets/ep   28.7  proact/ep   0.0  ent 0.576    125s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  25  uf   26.3M  rew +0.018  resets/ep   27.2  proact/ep   0.1  ent 0.598    131s
+it  26  uf   27.2M  rew +0.016  resets/ep   27.4  proact/ep   0.1  ent 0.602    136s
+it  27  uf   28.3M  rew +0.017  resets/ep   27.5  proact/ep   0.2  ent 0.595    140s
+it  28  uf   29.3M  rew +0.017  resets/ep   27.5  proact/ep   0.1  ent 0.618    145s
+it  29  uf   30.3M  rew +0.015  resets/ep   29.4  proact/ep   0.0  ent 0.666    150s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  30  uf   31.3M  rew +0.017  resets/ep   26.5  proact/ep   0.1  ent 0.629    156s
+it  31  uf   32.3M  rew +0.018  resets/ep   27.8  proact/ep   0.0  ent 0.611    161s
+it  32  uf   33.3M  rew +0.015  resets/ep   29.2  proact/ep   0.1  ent 0.558    166s
+it  33  uf   34.4M  rew +0.019  resets/ep   27.6  proact/ep   0.1  ent 0.558    171s
+it  34  uf   35.5M  rew +0.016  resets/ep   30.3  proact/ep   0.0  ent 0.590    176s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  35  uf   36.5M  rew +0.021  resets/ep   25.3  proact/ep   0.0  ent 0.576    182s
+it  36  uf   37.5M  rew +0.021  resets/ep   23.0  proact/ep   0.0  ent 0.539    187s
+it  37  uf   38.4M  rew +0.018  resets/ep   25.8  proact/ep   0.0  ent 0.535    191s
+it  38  uf   39.5M  rew +0.015  resets/ep   30.4  proact/ep   0.1  ent 0.607    197s
+it  39  uf   40.5M  rew +0.017  resets/ep   25.9  proact/ep   0.1  ent 0.601    201s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  40  uf   41.5M  rew +0.017  resets/ep   27.3  proact/ep   0.1  ent 0.566    207s
+it  41  uf   42.4M  rew +0.020  resets/ep   24.5  proact/ep   0.0  ent 0.536    212s
+it  42  uf   43.4M  rew +0.018  resets/ep   26.7  proact/ep   0.0  ent 0.527    217s
+it  43  uf   44.5M  rew +0.020  resets/ep   25.5  proact/ep   0.0  ent 0.574    222s
+it  44  uf   45.5M  rew +0.017  resets/ep   27.3  proact/ep   0.0  ent 0.556    226s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  45  uf   46.5M  rew +0.021  resets/ep   25.4  proact/ep   0.0  ent 0.492    233s
+it  46  uf   47.6M  rew +0.017  resets/ep   29.2  proact/ep   0.0  ent 0.498    238s
+it  47  uf   48.5M  rew +0.019  resets/ep   25.2  proact/ep   0.0  ent 0.522    242s
+it  48  uf   49.5M  rew +0.021  resets/ep   23.3  proact/ep   0.0  ent 0.558    247s
+it  49  uf   50.4M  rew +0.014  resets/ep   28.0  proact/ep   0.1  ent 0.555    252s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  50  uf   51.5M  rew +0.019  resets/ep   26.5  proact/ep   0.0  ent 0.546    258s
+it  51  uf   52.5M  rew +0.017  resets/ep   27.6  proact/ep   0.0  ent 0.581    262s
+it  52  uf   53.5M  rew +0.018  resets/ep   26.0  proact/ep   0.0  ent 0.583    267s
+it  53  uf   54.4M  rew +0.016  resets/ep   27.5  proact/ep   0.0  ent 0.574    272s
+it  54  uf   55.4M  rew +0.020  resets/ep   24.3  proact/ep   0.0  ent 0.532    277s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  55  uf   56.5M  rew +0.019  resets/ep   28.1  proact/ep   0.0  ent 0.552    284s
+it  56  uf   57.5M  rew +0.018  resets/ep   26.6  proact/ep   0.0  ent 0.597    288s
+it  57  uf   58.5M  rew +0.019  resets/ep   25.5  proact/ep   0.0  ent 0.596    293s
+it  58  uf   59.5M  rew +0.019  resets/ep   26.0  proact/ep   0.0  ent 0.592    298s
+it  59  uf   60.5M  rew +0.020  resets/ep   24.9  proact/ep   0.1  ent 0.566    303s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  60  uf   61.5M  rew +0.016  resets/ep   28.0  proact/ep   0.0  ent 0.627    309s
+it  61  uf   62.5M  rew +0.018  resets/ep   25.0  proact/ep   0.1  ent 0.629    313s
+it  62  uf   63.5M  rew +0.018  resets/ep   27.0  proact/ep   0.0  ent 0.617    318s
+it  63  uf   64.5M  rew +0.023  resets/ep   22.5  proact/ep   0.0  ent 0.568    323s
+it  64  uf   65.5M  rew +0.017  resets/ep   27.1  proact/ep   0.0  ent 0.519    327s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  65  uf   66.5M  rew +0.023  resets/ep   22.0  proact/ep   0.0  ent 0.508    333s
+it  66  uf   67.4M  rew +0.021  resets/ep   23.2  proact/ep   0.0  ent 0.508    338s
+it  67  uf   68.4M  rew +0.017  resets/ep   26.2  proact/ep   0.0  ent 0.546    342s
+it  68  uf   69.3M  rew +0.018  resets/ep   25.5  proact/ep   0.0  ent 0.556    347s
+it  69  uf   70.3M  rew +0.020  resets/ep   24.6  proact/ep   0.1  ent 0.572    351s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  70  uf   71.4M  rew +0.021  resets/ep   24.7  proact/ep   0.0  ent 0.591    358s
+it  71  uf   72.4M  rew +0.017  resets/ep   27.0  proact/ep   0.0  ent 0.594    363s
+it  72  uf   73.3M  rew +0.019  resets/ep   24.7  proact/ep   0.0  ent 0.531    367s
+it  73  uf   74.3M  rew +0.019  resets/ep   25.6  proact/ep   0.0  ent 0.568    371s
+it  74  uf   75.3M  rew +0.018  resets/ep   27.4  proact/ep   0.0  ent 0.489    377s
+  [val] score 0.996  e2n3 38.5  e3n4 29.8
+it  75  uf   76.3M  rew +0.017  resets/ep   27.2  proact/ep   0.0  ent 0.522    383s
+it  76  uf   77.4M  rew +0.016  resets/ep   29.2  proact/ep   0.0  ent 0.478    388s
+it  77  uf   78.4M  rew +0.018  resets/ep   26.1  proact/ep   0.0  ent 0.512    393s
+it  78  uf   79.4M  rew +0.018  resets/ep   27.0  proact/ep   0.0  ent 0.483    397s
+it  79  uf   80.4M  rew +0.017  resets/ep   27.8  proact/ep   0.0  ent 0.469    402s
+  [val] score 1.028  e2n3 41.9  e3n4 29.1
+it  80  uf   81.4M  rew +0.016  resets/ep   27.3  proact/ep   0.0  ent 0.502    408s
+it  81  uf   82.3M  rew +0.018  resets/ep   25.4  proact/ep   0.0  ent 0.478    413s
+it  82  uf   83.3M  rew +0.017  resets/ep   27.6  proact/ep   0.0  ent 0.503    418s
+it  83  uf   84.4M  rew +0.023  resets/ep   23.9  proact/ep   0.0  ent 0.516    423s
+it  84  uf   85.4M  rew +0.021  resets/ep   25.4  proact/ep   0.0  ent 0.544    428s
+  [val] score 0.996  e2n3 38.5  e3n4 29.8
+it  85  uf   86.4M  rew +0.018  resets/ep   25.3  proact/ep   0.0  ent 0.547    434s
+it  86  uf   87.4M  rew +0.022  resets/ep   22.9  proact/ep   0.0  ent 0.481    438s
+it  87  uf   88.4M  rew +0.021  resets/ep   24.6  proact/ep   0.0  ent 0.501    443s
+it  88  uf   89.3M  rew +0.019  resets/ep   24.2  proact/ep   0.0  ent 0.501    447s
+it  89  uf   90.3M  rew +0.017  resets/ep   26.7  proact/ep   0.0  ent 0.525    452s
+  [val] score 0.996  e2n3 38.5  e3n4 29.8
+it  90  uf   91.3M  rew +0.018  resets/ep   25.4  proact/ep   0.0  ent 0.553    458s
+it  91  uf   92.3M  rew +0.019  resets/ep   27.3  proact/ep   0.0  ent 0.585    463s
+it  92  uf   93.3M  rew +0.020  resets/ep   24.2  proact/ep   0.0  ent 0.614    468s
+it  93  uf   94.3M  rew +0.018  resets/ep   25.0  proact/ep   0.0  ent 0.586    473s
+it  94  uf   95.3M  rew +0.016  resets/ep   28.1  proact/ep   0.0  ent 0.586    478s
+  [val] score 0.996  e2n3 38.5  e3n4 29.8
+it  95  uf   96.2M  rew +0.017  resets/ep   25.8  proact/ep   0.0  ent 0.592    484s
+it  96  uf   97.2M  rew +0.013  resets/ep   30.2  proact/ep   0.0  ent 0.552    489s
+it  97  uf   98.2M  rew +0.017  resets/ep   25.3  proact/ep   0.0  ent 0.538    493s
+it  98  uf   99.2M  rew +0.019  resets/ep   26.3  proact/ep   0.0  ent 0.469    498s
+it  99  uf  100.2M  rew +0.019  resets/ep   26.9  proact/ep   0.0  ent 0.488    503s
+  [val] score 0.971  e2n3 38.9  e3n4 28.0
+it 100  uf  101.2M  rew +0.021  resets/ep   24.4  proact/ep   0.0  ent 0.500    510s
+it 101  uf  102.2M  rew +0.016  resets/ep   28.4  proact/ep   0.0  ent 0.501    515s
+it 102  uf  103.3M  rew +0.017  resets/ep   28.6  proact/ep   0.0  ent 0.455    520s
+it 103  uf  104.3M  rew +0.019  resets/ep   26.0  proact/ep   0.0  ent 0.466    525s
+it 104  uf  105.3M  rew +0.020  resets/ep   25.8  proact/ep   0.0  ent 0.467    530s
+  [val] score 0.996  e2n3 38.5  e3n4 29.8
+it 105  uf  106.3M  rew +0.020  resets/ep   24.1  proact/ep   0.0  ent 0.419    536s
+it 106  uf  107.3M  rew +0.023  resets/ep   23.5  proact/ep   0.0  ent 0.401    541s
+it 107  uf  108.4M  rew +0.021  resets/ep   26.8  proact/ep   0.0  ent 0.348    546s
+it 108  uf  109.5M  rew +0.020  resets/ep   27.4  proact/ep   0.0  ent 0.355    552s
+it 109  uf  110.5M  rew +0.018  resets/ep   28.0  proact/ep   0.0  ent 0.362    556s
+  [val] score 0.996  e2n3 38.5  e3n4 29.8
+it 110  uf  111.5M  rew +0.021  resets/ep   25.0  proact/ep   0.0  ent 0.353    562s
+it 111  uf  112.5M  rew +0.017  resets/ep   29.0  proact/ep   0.0  ent 0.371    567s
+it 112  uf  113.5M  rew +0.020  resets/ep   25.8  proact/ep   0.0  ent 0.408    571s
+it 113  uf  114.5M  rew +0.017  resets/ep   26.2  proact/ep   0.0  ent 0.424    576s
+it 114  uf  115.5M  rew +0.020  resets/ep   25.6  proact/ep   0.0  ent 0.457    580s
+  [val] score 0.996  e2n3 38.5  e3n4 29.8
+it 115  uf  116.5M  rew +0.019  resets/ep   25.5  proact/ep   0.0  ent 0.456    586s
+it 116  uf  117.5M  rew +0.015  resets/ep   27.7  proact/ep   0.0  ent 0.520    590s
+it 117  uf  118.5M  rew +0.018  resets/ep   27.1  proact/ep   0.0  ent 0.560    595s
+it 118  uf  119.5M  rew +0.017  resets/ep   27.9  proact/ep   0.0  ent 0.598    599s
+it 119  uf  120.4M  rew +0.016  resets/ep   26.7  proact/ep   0.0  ent 0.570    604s
+  [val] score 0.996  e2n3 38.5  e3n4 29.8
+it 120  uf  121.4M  rew +0.021  resets/ep   23.1  proact/ep   0.1  ent 0.539    610s
+it 121  uf  122.4M  rew +0.015  resets/ep   29.6  proact/ep   0.0  ent 0.559    615s
+it 122  uf  123.5M  rew +0.018  resets/ep   27.6  proact/ep   0.1  ent 0.601    620s
+it 123  uf  124.5M  rew +0.019  resets/ep   25.4  proact/ep   0.0  ent 0.609    624s
+it 124  uf  125.6M  rew +0.017  resets/ep   29.6  proact/ep   0.0  ent 0.616    630s
+  [val] score 1.016  e2n3 38.9  e3n4 30.7
+it 125  uf  126.6M  rew +0.018  resets/ep   26.5  proact/ep   0.1  ent 0.658    636s
+it 126  uf  127.6M  rew +0.018  resets/ep   27.5  proact/ep   0.1  ent 0.654    640s
+it 127  uf  128.6M  rew +0.019  resets/ep   23.5  proact/ep   0.1  ent 0.629    644s
+it 128  uf  129.5M  rew +0.020  resets/ep   23.7  proact/ep   0.1  ent 0.594    648s
+it 129  uf  130.5M  rew +0.017  resets/ep   26.0  proact/ep   0.0  ent 0.592    653s
+  [val] score 0.962  e2n3 37.6  e3n4 28.5
+it 130  uf  131.5M  rew +0.017  resets/ep   27.5  proact/ep   0.1  ent 0.583    659s
+it 131  uf  132.5M  rew +0.017  resets/ep   25.3  proact/ep   0.1  ent 0.591    663s
+it 132  uf  133.5M  rew +0.019  resets/ep   26.8  proact/ep   0.0  ent 0.595    668s
+it 133  uf  134.5M  rew +0.017  resets/ep   26.6  proact/ep   0.1  ent 0.585    672s
+it 134  uf  135.5M  rew +0.021  resets/ep   23.7  proact/ep   0.1  ent 0.551    676s
+  [val] score 1.040  e2n3 39.7  e3n4 31.5
+it 135  uf  136.5M  rew +0.018  resets/ep   26.4  proact/ep   0.1  ent 0.575    682s
+it 136  uf  137.4M  rew +0.017  resets/ep   25.2  proact/ep   0.0  ent 0.552    686s
+it 137  uf  138.4M  rew +0.017  resets/ep   27.4  proact/ep   0.1  ent 0.592    691s
+it 138  uf  139.3M  rew +0.018  resets/ep   24.8  proact/ep   0.1  ent 0.583    695s
+it 139  uf  140.4M  rew +0.015  resets/ep   30.7  proact/ep   0.1  ent 0.572    700s
+  [val] score 1.118  e2n3 43.6  e3n4 33.2
+it 140  uf  141.4M  rew +0.018  resets/ep   27.2  proact/ep   0.0  ent 0.551    706s
+it 141  uf  142.5M  rew +0.021  resets/ep   25.0  proact/ep   0.2  ent 0.560    711s
+it 142  uf  143.5M  rew +0.019  resets/ep   27.5  proact/ep   0.1  ent 0.543    716s
+it 143  uf  144.5M  rew +0.017  resets/ep   26.8  proact/ep   0.1  ent 0.593    721s
+it 144  uf  145.6M  rew +0.018  resets/ep   27.9  proact/ep   0.1  ent 0.555    726s
+  [val] score 0.980  e2n3 38.2  e3n4 29.1
+it 145  uf  146.5M  rew +0.019  resets/ep   24.6  proact/ep   0.0  ent 0.568    732s
+it 146  uf  147.5M  rew +0.020  resets/ep   25.5  proact/ep   0.1  ent 0.601    737s
+it 147  uf  148.5M  rew +0.022  resets/ep   22.9  proact/ep   0.1  ent 0.588    741s
+it 148  uf  149.5M  rew +0.017  resets/ep   26.0  proact/ep   0.1  ent 0.603    746s
+it 149  uf  150.5M  rew +0.018  resets/ep   25.8  proact/ep   0.0  ent 0.565    751s
+  [val] score 1.012  e2n3 41.7  e3n4 28.3
+done: 150.5M uf, best val 0.962, 753s

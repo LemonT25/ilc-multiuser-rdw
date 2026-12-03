@@ -1,0 +1,26 @@
+{
+ "cfg": {
+  "lr": 0.001,
+  "gamma": 0.95,
+  "lam": 0.95,
+  "clip": 0.2,
+  "epochs": 4,
+  "minibatches": 2,
+  "ent_coef": 0.01,
+  "vf_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "hidden": 128,
+  "w_d": 0.1,
+  "w_v": 0.5,
+  "d_cap": 30.0
+ },
+ "args": {
+  "tag": "sweep_lr10",
+  "seed": 0,
+  "iters": 60,
+  "eps_per_iter": 48,
+  "workers": 7,
+  "val_every": 5,
+  "cfg": "{\"lr\": 1.0e-3}"
+ }
+}

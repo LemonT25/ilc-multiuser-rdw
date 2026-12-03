@@ -1,0 +1,131 @@
+== e3 n6, seed 1, episode 7 ==
+(98 decision records: 8 applied,
+ 90 evaluated-but-maintained)
+--- applied ---
+{
+ "frame": 3650,
+ "t": 73.0,
+ "maintain": {
+  "resets": 2,
+  "tti": 0.953,
+  "dmin": 1.107,
+  "J": 2.238
+ },
+ "debt": [
+  3.83,
+  2.22,
+  4.71,
+  1.06,
+  2.57,
+  2.77
+ ],
+ "cands": [
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 1.108,
+   "J": 1.0,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": -90,
+   "at": 3651,
+   "J_eff": 0.863
+  },
+  {
+   "resets": 2,
+   "tti": 0.087,
+   "dmin": 1.107,
+   "J": 2.022,
+   "user": 2,
+   "type": "reset_at",
+   "dir_deg": -90,
+   "at": 3657,
+   "J_eff": 1.884
+  },
+  {
+   "resets": 2,
+   "tti": 0.953,
+   "dmin": 1.107,
+   "J": 2.238,
+   "user": 2,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 2.238
+  }
+ ],
+ "chosen": [
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 1.108,
+   "J": 1.0,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": -90,
+   "at": 3651,
+   "J_eff": 0.863
+  }
+ ],
+ "skipped_cands": 0,
+ "applied": [
+  "reset_now"
+ ]
+}
+--- rejected (margin not met) ---
+{
+ "frame": 4050,
+ "t": 81.0,
+ "maintain": {
+  "resets": 1,
+  "tti": 0.613,
+  "dmin": 1.24,
+  "J": 1.153
+ },
+ "debt": [
+  4.02,
+  2.74,
+  4.71,
+  1.1,
+  2.85,
+  3.01
+ ],
+ "cands": [
+  {
+   "resets": 1,
+   "tti": 0,
+   "dmin": 1.201,
+   "J": 1.0,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": -90,
+   "at": 4051,
+   "J_eff": 0.872
+  },
+  {
+   "resets": 2,
+   "tti": 0.753,
+   "dmin": 1.241,
+   "J": 2.188,
+   "user": 2,
+   "type": "reset_now",
+   "dir_deg": 91,
+   "at": 4051,
+   "J_eff": 2.06
+  },
+  {
+   "resets": 1,
+   "tti": 0.613,
+   "dmin": 1.24,
+   "J": 1.153,
+   "user": 2,
+   "type": "slow",
+   "dir_deg": null,
+   "at": null,
+   "J_eff": 1.153
+  }
+ ],
+ "chosen": [],
+ "skipped_cands": 0,
+ "applied": []
+}

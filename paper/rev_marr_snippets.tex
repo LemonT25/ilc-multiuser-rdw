@@ -1,0 +1,125 @@
+% ======================================================================
+% Snippets for supplemental.tex (not \input anywhere; copy the parts).
+% Sources checked 2026-12-03:
+%   MARR, TVCG 31(3) 2025, Table II, Fig. 4, Sec. III-B..E, Table I;
+%   MARR IEEE supplementary PDF, Tables I-III (vertices in units of W);
+%   our murdw_sim/env.py (MU_ENVS), phase4_marl/{marl_sim,mappo,train}.py.
+% ======================================================================
+
+% ----------------------------------------------------------------------
+% (1) NEW TABLE: our conditions vs. MARR's experiments.
+%     Suggested place: Sec. "Baseline tables" or start of the MARR section.
+%     Suggested sentence in the text:
+%       Table~\ref{tab:s_envmap} relates our ten conditions to MARR's
+%       simulation experiments. Room sizes, user counts, the walking task,
+%       walking speeds, and gain thresholds follow MARR. The obstacle
+%       layouts are three of MARR's six layout types with our own
+%       dimensions, and E1 and E2 are empty rooms. Only E3 has a direct
+%       counterpart among MARR's experiments.
+% ----------------------------------------------------------------------
+\begin{table*}[tb]
+  \caption{Our conditions and their counterparts in MARR's simulation
+  experiments~\cite{lee2025marr}. Coordinates are in meters with the room
+  center as origin. MARR's dimensions follow from the vertex tables of
+  its supplementary material for the given room side. MARR's own labels
+  E4 and E5 denote other experiments than ours (last row).}
+  \label{tab:s_envmap}
+  \centering
+  \scriptsize
+  \begin{tabular}{@{}l l l >{\raggedright\arraybackslash}p{0.21\textwidth} >{\raggedright\arraybackslash}p{0.23\textwidth} >{\raggedright\arraybackslash}p{0.25\textwidth}@{}}
+  \toprule
+  ours & room & users & obstacles (ours) & counterpart in MARR &
+  obstacles in MARR's counterpart \\
+  \midrule
+  E1 & $5{\times}5$ & 2 & none &
+  E1 ($5{\times}5$, 2 users), which has no empty room &
+  simple, circle, or complex layout \\
+  E2 & $10{\times}10$ & 2, 3 & none &
+  E2 ($10{\times}10$, 2 and 3 users), which has no empty room &
+  simple, circle, or complex layout \\
+  E3 & $20{\times}20$ & 2, 4, 6, 8 &
+  four squares of $2{\times}2$, centers $(\pm5,\pm5)$ &
+  E3 (same room size and user counts, regular-squares layout) &
+  four squares of $4{\times}4$, centers $(\pm4,\pm4)$ \\
+  E4 & $10{\times}10$ & 2 &
+  rectangle of $3.5{\times}2.0$ at the middle of one wall &
+  simple layout of E2 and E5 &
+  rectangle of $5.0{\times}3.33$ at the middle of one wall \\
+  E5 & $10{\times}10$ & 2 &
+  circle of radius 1.25 at the center &
+  circle layout of E2 &
+  circle of radius 1.0 at the center \\
+  E5b & $10{\times}10$ & 2 &
+  four squares of $1{\times}1$, centers $(\pm2.5,\pm2.5)$ &
+  none; MARR uses regular squares only at $20{\times}20$ &
+  (same vertex table at this size: four squares of $2{\times}2$,
+  centers $(\pm2,\pm2)$) \\
+  \midrule
+  \multicolumn{6}{@{}p{0.98\textwidth}@{}}{Not used by us: MARR's
+  complex layout (in its E1 and E2), and its E4 (complex layout with one
+  obstacle added or removed, a layout unseen in training) and E5 (simple
+  layout at $10{\times}10$ with a resetter trained at $5{\times}5$).}\\
+  \bottomrule
+  \end{tabular}
+\end{table*}
+
+% ----------------------------------------------------------------------
+% (2) Table tab:s_marlmap: REPLACEMENT ROWS (same two-column format).
+%     Rows not listed here (algorithm, discount, network, frame rate,
+%     trials) agree with the TVCG version and stay as they are.
+% ----------------------------------------------------------------------
+
+% --- row "code": replace
+  code: not public. The supplementary material gives the obstacle
+  vertices of all layouts and statistics tables; its link to source code
+  is an unfilled placeholder &
+  reimplemented from the paper's description \\
+
+% --- row "action": replace
+  action: reset direction within $\pm\pi/2$ of the normal of the wall or
+  obstacle (boundary reset) or of the reversed heading (reset between
+  users) &
+  $K{=}16$ discrete directions within $\pm\pi/2$ of the reversed heading
+  for both kinds of reset, then the shared safety check \\
+
+% --- row "state": replace
+  state: each actor observes its own position and orientation, scaled to
+  $[-1,1]$ (dimension 3); the critic collects these from all users &
+  own pose, trigger type, room size, and the 3 nearest other users
+  (sorted by distance, masked; dimension 30); the critic also sees pooled
+  statistics of all users (dimension 35) \\
+
+% --- row "reward": replace
+  reward: $w_r R_r + w_d R_d + w_a R_a$ with $R_r{=}-1$ per reset, $R_d$
+  the distance walked until the next reset divided by the room side, and
+  $R_a$ the share of visible area within $\pm\pi/8$ of the reset
+  direction; $w_r{=}1.0$, $w_d{=}0.042$, $w_a{=}0.9$, found by random
+  search &
+  event-driven semi-MDP: $r = -1 + w_d\,d_{\mathrm{walk}}$ (meters to the
+  user's next reset, capped at 30\,m, not divided by the room side)
+  $+\,w_v\,v_{\mathrm{fwd}}$ (visible-area share within $\pm60^{\circ}$,
+  15 rays, 4\,m); $w_d{=}0.1$, $w_v{=}0.5$, with a sweep around these
+  values (Table~\ref{tab:s_marlsweep}) \\
+
+% --- row "training": replace
+  training: one model for each room size, obstacle layout (simple,
+  circle, regular squares, complex), and steering method; episodes with
+  two users; at most $1.5{\cdot}10^{7}$ steps &
+  one model for all conditions, trained on a mixture of our E2 (empty,
+  2 or 3 users) and E3 (2, 3, or 4 users) with APF steering;
+  $3.0{\cdot}10^{8}$ user-frames per seed (plateau confirmed,
+  Fig.~\ref{fig:s_curves}) \\
+
+% --- new row (optional, after "trials"): baselines' names
+  fixed resetters compared: modified reset-to-center (MR2C), R2G, and
+  step-forward R2G (SFR2G) &
+  R2C and R2G with the shared safety check \\
+
+% ----------------------------------------------------------------------
+% (3) Paragraph "Mapping to MARR." (supplement): replacement for its
+%     first two sentences.
+% ----------------------------------------------------------------------
+% MARR's learned resetter has no public implementation. Its article
+% contains no code statement, and the link to source code in its
+% supplementary material is an unfilled placeholder. The supplementary
+% material does give the obstacle vertices of all layouts.
